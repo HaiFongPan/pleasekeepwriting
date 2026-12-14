@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:06:46.297Z",
+  "generatedAt": "2026-12-14T09:31:15.082Z",
   "books": [
     {
       "bookId": "3300004347",
@@ -33,7 +33,7 @@
       "publishTime": "2024-11-06 00:00:00",
       "isbn": "9787516837917",
       "publicRating": 917,
-      "publicRatingCount": 2461
+      "publicRatingCount": 2465
     },
     {
       "bookId": "3300161041",
@@ -50,7 +50,7 @@
       "publishTime": "2025-09-02 00:00:00",
       "isbn": null,
       "publicRating": 865,
-      "publicRatingCount": 3083
+      "publicRatingCount": 3084
     },
     {
       "bookId": "3300020163",
@@ -67,7 +67,7 @@
       "publishTime": "2021-08-01 00:00:00",
       "isbn": "9787536094352",
       "publicRating": 887,
-      "publicRatingCount": 37393
+      "publicRatingCount": 37397
     },
     {
       "bookId": "26211887",
@@ -101,7 +101,7 @@
       "publishTime": "2023-04-01 00:00:00",
       "isbn": "9787521752236",
       "publicRating": 930,
-      "publicRatingCount": 4394
+      "publicRatingCount": 4396
     },
     {
       "bookId": "3300117751",
@@ -186,7 +186,7 @@
       "publishTime": "2023-06-01 00:00:00",
       "isbn": "9787572610912",
       "publicRating": 921,
-      "publicRatingCount": 112575
+      "publicRatingCount": 112598
     },
     {
       "bookId": "909893",
@@ -203,7 +203,7 @@
       "publishTime": "2017-07-01 00:00:00",
       "isbn": "9787513943239",
       "publicRating": 685,
-      "publicRatingCount": 7238
+      "publicRatingCount": 7239
     },
     {
       "bookId": "3300076264",
@@ -305,7 +305,7 @@
       "publishTime": "2022-08-01 00:00:00",
       "isbn": "9787555913726",
       "publicRating": 916,
-      "publicRatingCount": 69905
+      "publicRatingCount": 69927
     },
     {
       "bookId": "41598972",
@@ -322,7 +322,7 @@
       "publishTime": "2021-09-10 00:00:00",
       "isbn": "9787552036107",
       "publicRating": 783,
-      "publicRatingCount": 9807
+      "publicRatingCount": 9819
     },
     {
       "bookId": "651366",
@@ -356,7 +356,7 @@
       "publishTime": "2022-10-01 00:00:00",
       "isbn": "9787559852533",
       "publicRating": 920,
-      "publicRatingCount": 24143
+      "publicRatingCount": 24145
     },
     {
       "bookId": "39136896",
@@ -373,7 +373,7 @@
       "publishTime": "2021-06-01 00:00:00",
       "isbn": "9787115564672",
       "publicRating": 735,
-      "publicRatingCount": 4712
+      "publicRatingCount": 4713
     },
     {
       "bookId": "3300018939",
@@ -424,7 +424,7 @@
       "publishTime": "2022-07-01 00:00:00",
       "isbn": "9787547738207",
       "publicRating": 790,
-      "publicRatingCount": 3428
+      "publicRatingCount": 3429
     },
     {
       "bookId": "CB_6UTBcPBak4Bj6aN6YD",
@@ -458,7 +458,7 @@
       "publishTime": "2017-05-01 00:00:00",
       "isbn": "9787532774685",
       "publicRating": 860,
-      "publicRatingCount": 6429
+      "publicRatingCount": 6430
     },
     {
       "bookId": "42766048",
@@ -475,7 +475,7 @@
       "publishTime": "2022-01-01 00:00:00",
       "isbn": "9787521736816",
       "publicRating": 852,
-      "publicRatingCount": 9142
+      "publicRatingCount": 9147
     },
     {
       "bookId": "35433088",
@@ -594,24 +594,24 @@
       "publishTime": "2021-09-01 00:00:00",
       "isbn": "9787201175133",
       "publicRating": 918,
-      "publicRatingCount": 25794
+      "publicRatingCount": 25806
     },
     {
       "bookId": "24953118",
       "title": "鞑靼人沙漠",
       "author": "迪诺·布扎蒂",
-      "translator": "刘儒庭",
+      "translator": null,
       "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/118/24953118/t6_24953118.jpg",
       "finishedAt": "2022-04-17",
       "rating": null,
       "deepLink": "https://weread.qq.com/book-detail?type=1&v=376323b0717cc11e376fc59",
-      "intro": "九月的一天早上，年轻军官乔瓦尼·德罗戈前往巴斯蒂亚尼城堡驻守，城堡外面是一片沙漠，沙漠那边则是随时可能来犯的鞑靼人。德罗戈一边等待着沙漠那边的动静，一边忙碌于城堡、要塞、兵营内，满怀建功立业、捍卫崇高事业的梦想。三十年过去了，鞑靼人始终没有出现，德罗戈的生命和意志被消磨殆尽。这时，鞑靼人开始进攻了……",
-      "category": "精品小说-战争军旅",
-      "publisher": "四川人民出版社",
-      "publishTime": "2018-07-01 00:00:00",
-      "isbn": "9787220107597",
-      "publicRating": 860,
-      "publicRatingCount": 702
+      "intro": null,
+      "category": null,
+      "publisher": null,
+      "publishTime": null,
+      "isbn": null,
+      "publicRating": null,
+      "publicRatingCount": null
     },
     {
       "bookId": "40726710",
@@ -628,7 +628,7 @@
       "publishTime": "2021-06-01 00:00:00",
       "isbn": "9787553522838",
       "publicRating": 918,
-      "publicRatingCount": 36283
+      "publicRatingCount": 36292
     },
     {
       "bookId": "729213",
@@ -662,7 +662,7 @@
       "publishTime": "2020-08-01 00:00:00",
       "isbn": "9787201161693",
       "publicRating": 894,
-      "publicRatingCount": 141894
+      "publicRatingCount": 141920
     },
     {
       "bookId": "25856501",
@@ -713,7 +713,7 @@
       "publishTime": "2021-11-01 00:00:00",
       "isbn": "9787536094857",
       "publicRating": 604,
-      "publicRatingCount": 1987
+      "publicRatingCount": 1988
     },
     {
       "bookId": "41355053",
@@ -730,7 +730,7 @@
       "publishTime": "2021-08-01 00:00:00",
       "isbn": "9787208172036",
       "publicRating": 894,
-      "publicRatingCount": 4213
+      "publicRatingCount": 4215
     },
     {
       "bookId": "24953405",
@@ -747,7 +747,7 @@
       "publishTime": "2012-04-01 00:00:00",
       "isbn": "9787544722278",
       "publicRating": 814,
-      "publicRatingCount": 5550
+      "publicRatingCount": 5551
     },
     {
       "bookId": "38493609",
@@ -797,8 +797,8 @@
       "publisher": "上海译文出版社",
       "publishTime": "2011-08-01 00:00:00",
       "isbn": "9787532754687",
-      "publicRating": 731,
-      "publicRatingCount": 3266
+      "publicRating": 732,
+      "publicRatingCount": 3265
     },
     {
       "bookId": "30180143",
