@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:20:17.253Z",
+  "generatedAt": "2026-12-26T01:11:18.941Z",
   "books": [
     {
       "bookId": "3300004347",
@@ -16,7 +16,7 @@
       "publishTime": "2016-04-01 00:00:00",
       "isbn": "9787539990583",
       "publicRating": 935,
-      "publicRatingCount": 5164
+      "publicRatingCount": 5165
     },
     {
       "bookId": "3300178650",
@@ -33,7 +33,7 @@
       "publishTime": "2024-11-06 00:00:00",
       "isbn": "9787516837917",
       "publicRating": 917,
-      "publicRatingCount": 2505
+      "publicRatingCount": 2507
     },
     {
       "bookId": "3300161041",
@@ -50,7 +50,7 @@
       "publishTime": "2025-09-02 00:00:00",
       "isbn": null,
       "publicRating": 866,
-      "publicRatingCount": 3094
+      "publicRatingCount": 3095
     },
     {
       "bookId": "3300020163",
@@ -67,7 +67,7 @@
       "publishTime": "2021-08-01 00:00:00",
       "isbn": "9787536094352",
       "publicRating": 887,
-      "publicRatingCount": 37503
+      "publicRatingCount": 37511
     },
     {
       "bookId": "26211887",
@@ -101,7 +101,7 @@
       "publishTime": "2023-04-01 00:00:00",
       "isbn": "9787521752236",
       "publicRating": 930,
-      "publicRatingCount": 4453
+      "publicRatingCount": 4454
     },
     {
       "bookId": "3300117751",
@@ -117,8 +117,8 @@
       "publisher": "江苏凤凰文艺出版社",
       "publishTime": "2024-10-20 00:00:00",
       "isbn": "9787559489357",
-      "publicRating": 814,
-      "publicRatingCount": 2417
+      "publicRating": 815,
+      "publicRatingCount": 2419
     },
     {
       "bookId": "CB_3frFf5Ffj4Mq76875N1Im0O9",
@@ -152,7 +152,7 @@
       "publishTime": "2021-09-01 00:00:00",
       "isbn": "9787521731583",
       "publicRating": 775,
-      "publicRatingCount": 9184
+      "publicRatingCount": 9188
     },
     {
       "bookId": "CB_CIK1J21JHFvi6sA6su2Tz4Wb",
@@ -186,7 +186,7 @@
       "publishTime": "2023-06-01 00:00:00",
       "isbn": "9787572610912",
       "publicRating": 921,
-      "publicRatingCount": 112805
+      "publicRatingCount": 112814
     },
     {
       "bookId": "909893",
@@ -203,7 +203,7 @@
       "publishTime": "2017-07-01 00:00:00",
       "isbn": "9787513943239",
       "publicRating": 685,
-      "publicRatingCount": 7242
+      "publicRatingCount": 7243
     },
     {
       "bookId": "3300076264",
@@ -271,7 +271,7 @@
       "publishTime": "2019-12-01 00:00:00",
       "isbn": "9787544779319",
       "publicRating": 768,
-      "publicRatingCount": 5358
+      "publicRatingCount": 5359
     },
     {
       "bookId": "32463124",
@@ -305,7 +305,7 @@
       "publishTime": "2022-08-01 00:00:00",
       "isbn": "9787555913726",
       "publicRating": 916,
-      "publicRatingCount": 70179
+      "publicRatingCount": 70209
     },
     {
       "bookId": "41598972",
@@ -322,7 +322,7 @@
       "publishTime": "2021-09-10 00:00:00",
       "isbn": "9787552036107",
       "publicRating": 784,
-      "publicRatingCount": 9937
+      "publicRatingCount": 9952
     },
     {
       "bookId": "651366",
@@ -355,8 +355,8 @@
       "publisher": "广西师范大学出版社",
       "publishTime": "2022-10-01 00:00:00",
       "isbn": "9787559852533",
-      "publicRating": 919,
-      "publicRatingCount": 24204
+      "publicRating": 920,
+      "publicRatingCount": 24208
     },
     {
       "bookId": "39136896",
@@ -458,7 +458,7 @@
       "publishTime": "2017-05-01 00:00:00",
       "isbn": "9787532774685",
       "publicRating": 860,
-      "publicRatingCount": 6442
+      "publicRatingCount": 6444
     },
     {
       "bookId": "42766048",
@@ -475,7 +475,7 @@
       "publishTime": "2022-01-01 00:00:00",
       "isbn": "9787521736816",
       "publicRating": 852,
-      "publicRatingCount": 9180
+      "publicRatingCount": 9186
     },
     {
       "bookId": "35433088",
@@ -594,7 +594,7 @@
       "publishTime": "2021-09-01 00:00:00",
       "isbn": "9787201175133",
       "publicRating": 918,
-      "publicRatingCount": 25942
+      "publicRatingCount": 25954
     },
     {
       "bookId": "24953118",
@@ -628,7 +628,7 @@
       "publishTime": "2021-06-01 00:00:00",
       "isbn": "9787553522838",
       "publicRating": 918,
-      "publicRatingCount": 36405
+      "publicRatingCount": 36416
     },
     {
       "bookId": "729213",
@@ -662,7 +662,7 @@
       "publishTime": "2020-08-01 00:00:00",
       "isbn": "9787201161693",
       "publicRating": 894,
-      "publicRatingCount": 142169
+      "publicRatingCount": 142201
     },
     {
       "bookId": "25856501",
@@ -730,7 +730,7 @@
       "publishTime": "2021-08-01 00:00:00",
       "isbn": "9787208172036",
       "publicRating": 894,
-      "publicRatingCount": 4228
+      "publicRatingCount": 4230
     },
     {
       "bookId": "24953405",
@@ -747,7 +747,7 @@
       "publishTime": "2012-04-01 00:00:00",
       "isbn": "9787544722278",
       "publicRating": 813,
-      "publicRatingCount": 5565
+      "publicRatingCount": 5566
     },
     {
       "bookId": "38493609",
