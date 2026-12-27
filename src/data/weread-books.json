@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:11:18.941Z",
+  "generatedAt": "2026-12-27T00:48:57.020Z",
   "books": [
     {
       "bookId": "3300004347",
@@ -16,7 +16,7 @@
       "publishTime": "2016-04-01 00:00:00",
       "isbn": "9787539990583",
       "publicRating": 935,
-      "publicRatingCount": 5165
+      "publicRatingCount": 5168
     },
     {
       "bookId": "3300178650",
@@ -32,8 +32,8 @@
       "publisher": "台海出版社有限公司",
       "publishTime": "2024-11-06 00:00:00",
       "isbn": "9787516837917",
-      "publicRating": 917,
-      "publicRatingCount": 2507
+      "publicRating": 918,
+      "publicRatingCount": 2510
     },
     {
       "bookId": "3300161041",
@@ -50,7 +50,7 @@
       "publishTime": "2025-09-02 00:00:00",
       "isbn": null,
       "publicRating": 866,
-      "publicRatingCount": 3095
+      "publicRatingCount": 3096
     },
     {
       "bookId": "3300020163",
@@ -67,7 +67,7 @@
       "publishTime": "2021-08-01 00:00:00",
       "isbn": "9787536094352",
       "publicRating": 887,
-      "publicRatingCount": 37511
+      "publicRatingCount": 37527
     },
     {
       "bookId": "26211887",
@@ -101,7 +101,7 @@
       "publishTime": "2023-04-01 00:00:00",
       "isbn": "9787521752236",
       "publicRating": 930,
-      "publicRatingCount": 4454
+      "publicRatingCount": 4456
     },
     {
       "bookId": "3300117751",
@@ -186,7 +186,7 @@
       "publishTime": "2023-06-01 00:00:00",
       "isbn": "9787572610912",
       "publicRating": 921,
-      "publicRatingCount": 112814
+      "publicRatingCount": 112830
     },
     {
       "bookId": "909893",
@@ -305,7 +305,7 @@
       "publishTime": "2022-08-01 00:00:00",
       "isbn": "9787555913726",
       "publicRating": 916,
-      "publicRatingCount": 70209
+      "publicRatingCount": 70230
     },
     {
       "bookId": "41598972",
@@ -322,7 +322,7 @@
       "publishTime": "2021-09-10 00:00:00",
       "isbn": "9787552036107",
       "publicRating": 784,
-      "publicRatingCount": 9952
+      "publicRatingCount": 9959
     },
     {
       "bookId": "651366",
@@ -339,7 +339,7 @@
       "publishTime": "2012-07-01 00:00:00",
       "isbn": "9787301174821",
       "publicRating": 856,
-      "publicRatingCount": 30702
+      "publicRatingCount": 30701
     },
     {
       "bookId": "3300053438",
@@ -356,7 +356,7 @@
       "publishTime": "2022-10-01 00:00:00",
       "isbn": "9787559852533",
       "publicRating": 920,
-      "publicRatingCount": 24208
+      "publicRatingCount": 24211
     },
     {
       "bookId": "39136896",
@@ -475,7 +475,7 @@
       "publishTime": "2022-01-01 00:00:00",
       "isbn": "9787521736816",
       "publicRating": 852,
-      "publicRatingCount": 9186
+      "publicRatingCount": 9190
     },
     {
       "bookId": "35433088",
@@ -594,7 +594,7 @@
       "publishTime": "2021-09-01 00:00:00",
       "isbn": "9787201175133",
       "publicRating": 918,
-      "publicRatingCount": 25954
+      "publicRatingCount": 25973
     },
     {
       "bookId": "24953118",
@@ -628,7 +628,7 @@
       "publishTime": "2021-06-01 00:00:00",
       "isbn": "9787553522838",
       "publicRating": 918,
-      "publicRatingCount": 36416
+      "publicRatingCount": 36421
     },
     {
       "bookId": "729213",
@@ -662,7 +662,7 @@
       "publishTime": "2020-08-01 00:00:00",
       "isbn": "9787201161693",
       "publicRating": 894,
-      "publicRatingCount": 142201
+      "publicRatingCount": 142225
     },
     {
       "bookId": "25856501",
@@ -730,7 +730,7 @@
       "publishTime": "2021-08-01 00:00:00",
       "isbn": "9787208172036",
       "publicRating": 894,
-      "publicRatingCount": 4230
+      "publicRatingCount": 4231
     },
     {
       "bookId": "24953405",
@@ -747,7 +747,7 @@
       "publishTime": "2012-04-01 00:00:00",
       "isbn": "9787544722278",
       "publicRating": 813,
-      "publicRatingCount": 5566
+      "publicRatingCount": 5568
     },
     {
       "bookId": "38493609",
@@ -832,7 +832,7 @@
       "publishTime": "2017-08-01 00:00:00",
       "isbn": "9787549599349",
       "publicRating": 687,
-      "publicRatingCount": 5595
+      "publicRatingCount": 5596
     }
   ]
 }
