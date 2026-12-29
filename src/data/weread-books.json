@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:05:44.841Z",
+  "generatedAt": "2026-12-29T03:42:38.523Z",
   "books": [
     {
       "bookId": "3300004347",
@@ -16,7 +16,7 @@
       "publishTime": "2016-04-01 00:00:00",
       "isbn": "9787539990583",
       "publicRating": 935,
-      "publicRatingCount": 5168
+      "publicRatingCount": 5171
     },
     {
       "bookId": "3300178650",
@@ -33,7 +33,7 @@
       "publishTime": "2024-11-06 00:00:00",
       "isbn": "9787516837917",
       "publicRating": 918,
-      "publicRatingCount": 2512
+      "publicRatingCount": 2517
     },
     {
       "bookId": "3300161041",
@@ -50,7 +50,7 @@
       "publishTime": "2025-09-02 00:00:00",
       "isbn": null,
       "publicRating": 866,
-      "publicRatingCount": 3098
+      "publicRatingCount": 3101
     },
     {
       "bookId": "3300020163",
@@ -67,7 +67,7 @@
       "publishTime": "2021-08-01 00:00:00",
       "isbn": "9787536094352",
       "publicRating": 887,
-      "publicRatingCount": 37537
+      "publicRatingCount": 37540
     },
     {
       "bookId": "26211887",
@@ -151,8 +151,8 @@
       "publisher": "中信出版集团",
       "publishTime": "2021-09-01 00:00:00",
       "isbn": "9787521731583",
-      "publicRating": 775,
-      "publicRatingCount": 9189
+      "publicRating": 774,
+      "publicRatingCount": 9190
     },
     {
       "bookId": "CB_CIK1J21JHFvi6sA6su2Tz4Wb",
@@ -186,7 +186,7 @@
       "publishTime": "2023-06-01 00:00:00",
       "isbn": "9787572610912",
       "publicRating": 921,
-      "publicRatingCount": 112846
+      "publicRatingCount": 112863
     },
     {
       "bookId": "909893",
@@ -305,7 +305,7 @@
       "publishTime": "2022-08-01 00:00:00",
       "isbn": "9787555913726",
       "publicRating": 916,
-      "publicRatingCount": 70255
+      "publicRatingCount": 70290
     },
     {
       "bookId": "41598972",
@@ -322,7 +322,7 @@
       "publishTime": "2021-09-10 00:00:00",
       "isbn": "9787552036107",
       "publicRating": 784,
-      "publicRatingCount": 9966
+      "publicRatingCount": 9977
     },
     {
       "bookId": "651366",
@@ -356,7 +356,7 @@
       "publishTime": "2022-10-01 00:00:00",
       "isbn": "9787559852533",
       "publicRating": 919,
-      "publicRatingCount": 24219
+      "publicRatingCount": 24221
     },
     {
       "bookId": "39136896",
@@ -424,7 +424,7 @@
       "publishTime": "2022-07-01 00:00:00",
       "isbn": "9787547738207",
       "publicRating": 790,
-      "publicRatingCount": 3439
+      "publicRatingCount": 3440
     },
     {
       "bookId": "CB_6UTBcPBak4Bj6aN6YD",
@@ -458,7 +458,7 @@
       "publishTime": "2017-05-01 00:00:00",
       "isbn": "9787532774685",
       "publicRating": 860,
-      "publicRatingCount": 6445
+      "publicRatingCount": 6447
     },
     {
       "bookId": "42766048",
@@ -475,7 +475,7 @@
       "publishTime": "2022-01-01 00:00:00",
       "isbn": "9787521736816",
       "publicRating": 852,
-      "publicRatingCount": 9195
+      "publicRatingCount": 9202
     },
     {
       "bookId": "35433088",
@@ -594,7 +594,7 @@
       "publishTime": "2021-09-01 00:00:00",
       "isbn": "9787201175133",
       "publicRating": 918,
-      "publicRatingCount": 25989
+      "publicRatingCount": 26013
     },
     {
       "bookId": "24953118",
@@ -627,8 +627,8 @@
       "publisher": "上海文化出版社",
       "publishTime": "2021-06-01 00:00:00",
       "isbn": "9787553522838",
-      "publicRating": 918,
-      "publicRatingCount": 36435
+      "publicRating": 917,
+      "publicRatingCount": 36442
     },
     {
       "bookId": "729213",
@@ -662,7 +662,7 @@
       "publishTime": "2020-08-01 00:00:00",
       "isbn": "9787201161693",
       "publicRating": 894,
-      "publicRatingCount": 142248
+      "publicRatingCount": 142279
     },
     {
       "bookId": "25856501",
@@ -696,7 +696,7 @@
       "publishTime": "2019-11-01 00:00:00",
       "isbn": "9787513927277",
       "publicRating": 760,
-      "publicRatingCount": 2827
+      "publicRatingCount": 2828
     },
     {
       "bookId": "3300003116",
@@ -747,7 +747,7 @@
       "publishTime": "2012-04-01 00:00:00",
       "isbn": "9787544722278",
       "publicRating": 813,
-      "publicRatingCount": 5570
+      "publicRatingCount": 5572
     },
     {
       "bookId": "38493609",
